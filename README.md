@@ -1,6 +1,6 @@
 # INTE41043_008 – Student Result Predictor
 
-**Live app:** https://YOUR-APP-LINK.streamlit.app
+**Live app:** (https://inte41043008-du7vfcpryqh69z5jdbybss.streamlit.app/)
 
 ## Model
 scikit-learn pipeline: ColumnTransformer (median imputation + scaling for
